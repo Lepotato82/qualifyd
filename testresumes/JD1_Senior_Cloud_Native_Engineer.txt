@@ -1,0 +1,12 @@
+Senior Cloud-Native Engineer
+
+Role: Architect and maintain our highly available infrastructure.
+
+Requirements:
+- 5+ years of experience in cloud infrastructure engineering
+- Deep expertise in AWS (EC2, S3, RDS) — production-grade experience required
+- Strong proficiency in Kubernetes and Docker containerization
+- Experience building infrastructure as code using Terraform
+- Backend programming in Go or Python
+- Experience with CI/CD pipelines (Jenkins or GitHub Actions)
+- Bonus: experience with Helm, Prometheus, Grafana

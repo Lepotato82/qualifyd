@@ -1,0 +1,12 @@
+Frontend React Developer
+
+Role: Create beautiful, responsive user interfaces for our SaaS platform.
+
+Requirements:
+- Expert in React.js and modern React hooks (useState, useEffect, useContext, custom hooks)
+- Strong proficiency in TypeScript
+- Experience with server-side rendering using Next.js
+- Styling with Tailwind CSS
+- Understanding of REST API integration
+- State management experience (Redux or Zustand)
+- Bonus: experience with Storybook, Jest, or accessibility standards

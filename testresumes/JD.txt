@@ -1,0 +1,15 @@
+Job Description: AI Backend Software Engineer
+About the Role:
+We are looking for a backend-focused software engineer to help us build out our next generation of intelligent enterprise tools. You will be responsible for connecting our core application logic to advanced language models and ensuring our data retrieval is fast and accurate.
+
+Required Qualifications:
+
+Python Backend Development: Strong proficiency in writing scalable backend logic using Python.
+
+LLM / RAG Experience: Hands-on experience building and integrating Retrieval-Augmented Generation (RAG) pipelines or other LLM-based agent applications.
+
+API Design: Experience designing, building, and maintaining robust RESTful APIs.
+
+Database Management: Practical experience with Vector Databases (e.g., Pinecone, Weaviate, ChromaDB) and/or NoSQL databases.
+
+Cloud Infrastructure: Experience deploying applications using Cloud services (AWS, GCP) and containerization (Docker/Kubernetes).

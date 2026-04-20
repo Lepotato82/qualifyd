@@ -1,0 +1,52 @@
+# Root ignores for public GitHub readiness
+
+# Sensitive/local config
+backend/.env
+.env
+.env.*
+!.env.example
+.claude/
+
+# User-requested docs to keep local only
+PLAN.md
+PROPEL SOFT 5 (1).pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Backend runtime/generated data
+backend/data/
+backend/tmp_test/
+backend/tmp_chroma_test/
+
+# Node / frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/.cache/
+frontend/*.local
+
+# IDE / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Hackathon-local artifacts / screenshots
+1.png
+2.png
+3.png
+errorlog.txt
+tofix.txt
+juryquestions.txt

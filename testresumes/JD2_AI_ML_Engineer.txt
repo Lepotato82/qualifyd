@@ -1,0 +1,12 @@
+AI / Machine Learning Engineer
+
+Role: Build our next-generation predictive models and AI agents.
+
+Requirements:
+- Strong Python programming (3+ years production use)
+- Hands-on experience with deep learning frameworks (PyTorch or TensorFlow)
+- Experience building Retrieval-Augmented Generation (RAG) pipelines
+- Knowledge of vector databases (Pinecone, ChromaDB, or similar)
+- Solid understanding of SQL and data pipelines
+- Familiarity with LLMs and prompt engineering
+- Bonus: experience with HuggingFace, LangChain, or ONNX
